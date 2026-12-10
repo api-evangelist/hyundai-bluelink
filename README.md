@@ -87,6 +87,7 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://owners.hyundaiusa.com)
+- [Documentation](https://developer.amazon.com/)
 - [Getting started](http://owners.hyundaiusa.com/us/en/secondary-driver-security-setup)
 - [Terms of service](https://www.hyundaiusa.com/terms-conditions.aspx)
 - [Privacy policy](https://www.hyundaiusa.com/us/en/privacy-policy)
